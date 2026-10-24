@@ -13,3 +13,6 @@ A simple online shopping website designed to help older people shop independentl
 
 ## Repository
 - [Project repository](https://github.com/caique-abreu/CSSD-lab5)
+
+## Project Updates
+- [Update 1 - Week 5](./Project-Update-1)
