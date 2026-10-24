@@ -58,6 +58,5 @@
 
 - [Repository on main](https://github.com/caique-abreu/CSSD-lab5)
 - [Wiki Home](https://github.com/caique-abreu/CSSD-lab5/wiki)
-- Upload the completed Word document to the LMS.
 
 [Back to Wiki Home](./Home)
